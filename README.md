@@ -107,6 +107,7 @@ A curated collection of verified education discounts for students, educators, an
 * [MacPaw (CleanMyMac, etc.)](https://macpaw.com/macpaw-student-discount) - **30% OFF** MacPaw apps.
 * [WiFi Explorer](https://www.intuitibits.com/educational-discount-program/) - **50% OFF** via Intuitibits educational discount program.
 * [Disk Drill Pro](https://www.cleverfiles.com/noprofit.html) - **20% OFF** for education and nonprofits.
+* [Glide for Mac](https://www.glidemac.com/en/#pricing) - **35% OFF** lifetime Pro licenses for verified students and educators (`.edu`, `.ac.uk`, `.ac.jp`, `.edu.au`). Lightweight native Swift macOS utility for mouse gestures, driverless side buttons, independent scroll reversal, and window snapping.
 
 ## Academic & Engineering
 
