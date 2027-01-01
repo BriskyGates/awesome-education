@@ -48,6 +48,15 @@
 * [TablePlus](https://tableplus.com/) - **5 折**（使用 `.edu` 邮箱或附学生证邮件联系 `support@tableplus.io` 申请），数据库客户端。
 * [Linear](https://linear.app/docs/billing-and-plans) - 全日制学生与高校社团可申请 **1 年免费** Basic/Business 方案（教职工 75% OFF；需用学校邮箱发邮件至 `support@linear.app` 并附在读证明）。
 * [Azure 教育中心（原 Microsoft Imagine）](https://learn.microsoft.com/zh-cn/azure/education-hub/azure-dev-tools-teaching/program-faq) - 提供面向学生的免费开发工具与教学资源。
+* [Bootstrap Studio](https://bootstrapstudio.io/pages/student-license) - **免费**学生授权，基于 Bootstrap 框架的响应式网页可视化设计 IDE（支持 GitHub 教育包或学校身份验证）。
+* [Doppler](https://www.doppler.com/secretsops-for-students) - 在校期间**免费**使用 SecretsOps / Team 方案，环境变量与密钥集中管理平台。
+* [Requestly](https://requestly.com/student-program/) - 学生计划**免费**开放全部功能，开源 API 调试、请求拦截与 Mock 测试工具。
+* [Codecov](https://about.codecov.io/for/education/) - 教育用户**免费**在公有与私有仓库使用代码覆盖率分析服务。
+* [New Relic](https://newrelic.com/students) - **免费**面向学生提供全栈应用性能监控与可观测性平台（支持 GitHub 教育包或学校认证）。
+* [ConfigCat](https://configcat.com/student/) - 通过 GitHub Student Developer Pack **免费**使用 Pro 方案，功能开关（Feature Flags）管理服务。
+* [Mapbox](https://www.mapbox.com/education) - 面向学生与教师提供地图开发教育资源与开发额度。
+* [Blackfire.io](https://www.blackfire.io/students/) - 面向学生与教师**免费**提供 Profiler 订阅，用于代码性能剖析与瓶颈定位。
+* [Simple Analytics](https://dashboard.simpleanalytics.com/students) - **12 个月免费** Starter 方案，隐私优先的网站统计分析工具（支持学校邮箱或 GitHub 教育包认证）。
 
 ## 设计与创意
 
@@ -98,6 +107,9 @@
 * [OmniOutliner / OmniPlan / OmniFocus / OmniGraffle](https://store.omnigroup.com/edu/f9150b1a58d1d6e1ffffffff) - Omni 教育商店提供 **5.5–6 折**优惠。
 * [Banktivity](https://www.banktivity.com/content/contact/support_form.php) - **8 折**，联系客服申请，个人财务管理软件。
 * [Dropbox Education](https://www.dropbox.com/education) - 面向高校/教育机构的协作与云存储方案（个人学生主要使用免费基础版）。
+* [Lucidchart](https://lucid.co/lucidchart/use-cases/education) - **免费**教育账户，在线流程图、系统架构图与协作绘图工具（需学校邮箱认证）。
+* [Basecamp](https://basecamp.com/discounts) - 面向学生与教师**免费**提供团队协作与项目管理账户（使用学校邮箱申请）。
+* [RoboForm](https://www.roboform.com/promotions/college) - 高校学生与教授可享 **1 年免费** Premium 密码管理，之后续费享大幅教育折扣。
 
 ## 系统与实用工具
 
@@ -107,6 +119,8 @@
 * [MacPaw（CleanMyMac 等）](https://macpaw.com/macpaw-student-discount) - **7 折**，包含 CleanMyMac 等应用。
 * [WiFi Explorer](https://www.intuitibits.com/educational-discount-program/) - **5 折**（Intuitibits 教育优惠计划），WiFi 无线网络分析工具。
 * [Disk Drill Pro](https://www.cleverfiles.com/noprofit.html) - **8 折**（教育与非营利组织），数据恢复工具。
+* [Malwarebytes](https://www.malwarebytes.com/student) - **5 折**，设备安全与反恶意软件防护（需学生身份验证）。
+* [1001 Record](https://1001record.com/educational-discount) - **4 折（60% OFF）**，macOS 高清录屏与实时标注工具。
 
 ## 学术与工程软件
 
@@ -122,6 +136,10 @@
 * [Stata](https://www.stata.com/order/) - 学生专属低价授权（如 Stata/BE 约 \$48/半年起，需提交在读证明）。
 * [GraphPad Prism](https://www.graphpad.com/how-to-buy/) - 面向学生提供 Standard / Pro 年度折扣订阅（需提交学生证或导师证明）。
 * [Esri ArcGIS](https://www.esri.com/en-us/industries/higher-education/overview) - 提供学生低价授权，也可通过参加官方 Esri MOOC 免费获取课程期间的临时授权。
+* [Deepnote](https://deepnote.com/docs/edu-overview) - **免费**教育方案，支持 Python 与 SQL 的协作式数据科学 Notebook（不限团队与协作者数量）。
+* [Shapr3D](https://www.shapr3d.com/education) - **免费** 1 年可续期教育授权，跨平台专业 3D CAD 建模软件（面向学生与教职工）。
+* [Siemens Solid Edge](https://resources.sw.siemens.com/en-US/download-solid-edge-student-edition/) - **免费**学生版，西门子专业 3D CAD 工程设计软件。
+* [Astah UML](https://astah.net/products/free-student-license/) - **免费** 1 年学生授权，轻量级 UML 建模与思维导图工具。
 
 ## 云服务与 VPS
 
@@ -130,16 +148,17 @@
 * [腾讯云 · 云+校园](https://cloud.tencent.com/act/campus) - 面向 25 岁以下或在校学生提供轻量应用服务器、数据库及云开发等特惠套餐。
 * [华为云 · 高校生态 / 云创校园](https://www.huaweicloud.com/edu/) - 面向全日制在校大学生提供云服务器学生专享价、学习资源与认证支持。
 * [DigitalOcean](https://www.digitalocean.com/) - 通过 GitHub Student Developer Pack 可领取免费体验额度（具体额度以包内最新页面为准）。
+* [AWS Educate](https://aws.amazon.com/education/awseducate/) - **免费**面向学生与教师的 AWS 云计算技能课程、动手实验环境与职业学习路径。
 
 ## GitHub Student Developer Pack
 
 通过 [GitHub Education](https://github.com/education) 认证后可获取的精选权益（第三方合作列表会不定期轮换，请以官方页面为准）：
 
 * **GitHub 原生权益**：GitHub Pro、**GitHub Copilot Student（免费）**、GitHub Codespaces、更多 Actions 分钟数
-* **云与后端**：Microsoft Azure for Students、Heroku、DigitalOcean、MongoDB Atlas、Datadog、Sentry、SendGrid
-* **域名与安全**：Namecheap（免费 1 年 `.me` 域名）、1Password（含开发者工具）
-* **开发工具**：JetBrains IDEs、GitKraken、Tower
-* **学习平台**：DataCamp、Frontend Masters、Educative 等
+* **云与后端**：Microsoft Azure for Students、Heroku、DigitalOcean、MongoDB Atlas、Appwrite Pro、Datadog、Sentry、SendGrid
+* **域名与安全**：Namecheap（免费 1 年 `.me` 域名）、name.com、`.tech`、1Password（含开发者工具）
+* **开发工具**：JetBrains IDEs、GitKraken、Tower、Working Copy、Polypane
+* **学习平台**：DataCamp、Frontend Masters、Educative、Scrimba、Codédex 等
 * **其他工具**：Stripe、CARTO、Bitnami、Travis CI、Transifex、Unreal Engine
 
 ## 学术会员资格

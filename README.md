@@ -48,6 +48,15 @@ A curated collection of verified education discounts for students, educators, an
 * [TablePlus](https://tableplus.com/) - **50% OFF** database client (email `support@tableplus.io` with your `.edu` email or student ID).
 * [Linear](https://linear.app/docs/billing-and-plans) - **100% OFF for 1 year** on Basic/Business plans for full-time students & clubs (75% OFF for staff; email `support@linear.app` from your `.edu` address with proof of enrollment).
 * [Azure Education Hub (formerly Microsoft Imagine)](https://learn.microsoft.com/zh-cn/azure/education-hub/azure-dev-tools-teaching/program-faq) - Free developer tools and learning resources for students.
+* [Bootstrap Studio](https://bootstrapstudio.io/pages/student-license) - **Free** student license for building responsive websites with Bootstrap (apply via GitHub Student Developer Pack or school verification).
+* [Doppler](https://www.doppler.com/secretsops-for-students) - **Free** SecretsOps / Team plan for managing environment variables and secrets while enrolled.
+* [Requestly](https://requestly.com/student-program/) - **Free** full access to open-source API testing, interception, and mocking tools for students.
+* [Codecov](https://about.codecov.io/for/education/) - **Free** code coverage analysis on public and private repositories for students and educators.
+* [New Relic](https://newrelic.com/students) - **Free** observability and APM platform for students (apply via GitHub Student Developer Pack or school verification).
+* [ConfigCat](https://configcat.com/student/) - **Free** Pro feature flag plan for students verified via the GitHub Student Developer Pack.
+* [Mapbox](https://www.mapbox.com/education) - Educational resources and mapping platform perks for students and educators.
+* [Blackfire.io](https://www.blackfire.io/students/) - **Free** Profiler subscription for students and teachers to measure and optimize application performance.
+* [Simple Analytics](https://dashboard.simpleanalytics.com/students) - **12 months free** Starter plan for privacy-first website analytics (apply with a school email or GitHub Student Developer Pack).
 
 ## Design & Creative
 
@@ -98,6 +107,9 @@ A curated collection of verified education discounts for students, educators, an
 * [OmniOutliner / OmniPlan / OmniFocus / OmniGraffle](https://store.omnigroup.com/edu/f9150b1a58d1d6e1ffffffff) - **40%–45% OFF** via Omni Group Education Store.
 * [Banktivity](https://www.banktivity.com/content/contact/support_form.php) - **20% OFF** (contact support to apply).
 * [Dropbox Education](https://www.dropbox.com/education) - Institutional collaboration & cloud storage plans.
+* [Lucidchart](https://lucid.co/lucidchart/use-cases/education) - **Free** Education account for online flowcharts and architecture diagrams (verified school email required).
+* [Basecamp](https://basecamp.com/discounts) - **Free** accounts for teachers and students for team collaboration and project management (apply with a school email).
+* [RoboForm](https://www.roboform.com/promotions/college) - **12 months free** RoboForm Premium password manager for college students and professors, with discounted renewal thereafter.
 
 ## Utilities & System Tools
 
@@ -107,6 +119,8 @@ A curated collection of verified education discounts for students, educators, an
 * [MacPaw (CleanMyMac, etc.)](https://macpaw.com/macpaw-student-discount) - **30% OFF** MacPaw apps.
 * [WiFi Explorer](https://www.intuitibits.com/educational-discount-program/) - **50% OFF** via Intuitibits educational discount program.
 * [Disk Drill Pro](https://www.cleverfiles.com/noprofit.html) - **20% OFF** for education and nonprofits.
+* [Malwarebytes](https://www.malwarebytes.com/student) - **50% OFF** device security and anti-malware protection with student verification.
+* [1001 Record](https://1001record.com/educational-discount) - **60% OFF** macOS screen recording and annotation app for students and educators.
 
 ## Academic & Engineering
 
@@ -122,6 +136,10 @@ A curated collection of verified education discounts for students, educators, an
 * [Stata](https://www.stata.com/order/) - Discounted student licenses (e.g., Stata/BE starting around \$48 for 6 months with proof of enrollment).
 * [GraphPad Prism](https://www.graphpad.com/how-to-buy/) - Discounted annual student subscriptions (Standard and Pro) with student ID verification.
 * [Esri ArcGIS](https://www.esri.com/en-us/industries/higher-education/overview) - Discounted student use licenses and free temporary access via official Esri MOOCs.
+* [Deepnote](https://deepnote.com/docs/edu-overview) - **Free** Education plan for collaborative Python & SQL data science notebooks with unlimited teams and collaborators.
+* [Shapr3D](https://www.shapr3d.com/education) - **Free** annually renewable educational license for cross-platform 3D CAD modeling (students, teachers, and faculty).
+* [Siemens Solid Edge](https://resources.sw.siemens.com/en-US/download-solid-edge-student-edition/) - **Free** Student Edition of Siemens' professional 3D CAD engineering software.
+* [Astah UML](https://astah.net/products/free-student-license/) - **Free** 1-year student license for lightweight UML modeling and mind mapping.
 
 ## Cloud & VPS
 
@@ -130,16 +148,17 @@ A curated collection of verified education discounts for students, educators, an
 * [Tencent Cloud Campus](https://cloud.tencent.com/act/campus) - Discounted cloud server and database bundles for students / under-25 users.
 * [Huawei Cloud Education](https://www.huaweicloud.com/edu/) - Campus cloud server plans, learning resources, and certifications.
 * [DigitalOcean](https://www.digitalocean.com/) - Free trial credits available through the GitHub Student Developer Pack.
+* [AWS Educate](https://aws.amazon.com/education/awseducate/) - **Free** cloud computing training, hands-on labs, and career pathways from AWS for students and educators.
 
 ## GitHub Student Developer Pack
 
 Highlights available through [GitHub Education](https://github.com/education) (partner offers rotate periodically):
 
 * **GitHub**: GitHub Pro, **GitHub Copilot Student (Free)**, Codespaces, expanded Actions minutes
-* **Cloud & Backend**: Microsoft Azure for Students, Heroku, DigitalOcean, MongoDB Atlas, Datadog, Sentry, SendGrid
-* **Domains & Security**: Namecheap (1-year `.me` domain), 1Password
-* **DevTools**: JetBrains IDEs, GitKraken, Tower
-* **Learning**: DataCamp, Frontend Masters, Educative
+* **Cloud & Backend**: Microsoft Azure for Students, Heroku, DigitalOcean, MongoDB Atlas, Appwrite Pro, Datadog, Sentry, SendGrid
+* **Domains & Security**: Namecheap (1-year `.me` domain), name.com, `.tech`, 1Password
+* **DevTools**: JetBrains IDEs, GitKraken, Tower, Working Copy, Polypane
+* **Learning**: DataCamp, Frontend Masters, Educative, Scrimba, Codédex
 * **Other**: Stripe, CARTO, Bitnami, Travis CI, Transifex, Unreal Engine
 
 ## Academic Memberships
